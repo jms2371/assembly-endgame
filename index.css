@@ -143,14 +143,14 @@ section.keyboard {
 }
 
 section.keyboard > button {
-    height: 40px;
-    width: 40px;
+    height: 38px;
+    width: 38px;
     background-color: #FCBA29;
     border: 1px solid #D7D7D7;
     border-radius: 3px;
     cursor: pointer;
-    appearance: none;
-    -webkit-appearance: none;
+    color: #1E1E1E;
+    font: inherit;
 }
 
 section.keyboard > button.correct {
