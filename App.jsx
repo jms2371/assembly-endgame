@@ -15,7 +15,6 @@ import Confetti from "react-confetti"
  * ✅ Reveal what the word was if the user loses the game
  * ✅ Confetti drop when the user wins
  * 
- * Challenge: 🎊🎊🎊🎊🎊
  */
 
 export default function AssemblyEndgame() {
